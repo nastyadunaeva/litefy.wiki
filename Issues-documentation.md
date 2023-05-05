@@ -109,4 +109,4 @@ All of this adapts according to the user screen size.
 
 
 ## Submit the fix
-The feature is submitted by pull request in Github: [link](http://githublink/) – UPDATEEEEEEEEE
+The feature is submitted by pull request in Github: [link](http://githublink/) // TODO
