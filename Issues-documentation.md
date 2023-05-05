@@ -7,8 +7,17 @@ As a user, I want to add a song to a playlist, so that I can group songs which I
 
 As a reference we can use the Spotify feature. In the library there should be a button for playlist creation. Then a form where a user can specify information about a new playlist appears.
 
+<img width="273" alt="Screenshot 2023-05-05 at 15 27 13" src="https://user-images.githubusercontent.com/46561409/236487651-0f71d55b-655b-434e-bbbe-b7da4f884fae.png">
+<img width="272" alt="Screenshot 2023-05-05 at 15 27 28" src="https://user-images.githubusercontent.com/46561409/236487683-d86abd0e-eba4-4512-8db1-f7ceb80d4cf8.png">
 
 To add a song to a playlist there should be a button near the song “Add to playlist” which allows the user to select a playlist from the list.
+
+<img width="444" alt="Screenshot 2023-05-05 at 15 27 45" src="https://user-images.githubusercontent.com/46561409/236487908-3569b80c-9ff6-4529-a167-7aaa50d77047.png">
+<img width="296" alt="Screenshot 2023-05-05 at 15 28 03" src="https://user-images.githubusercontent.com/46561409/236487918-e4b47213-0797-4877-82e4-49287bce78b1.png">
+<img width="294" alt="Screenshot 2023-05-05 at 15 28 16" src="https://user-images.githubusercontent.com/46561409/236488066-c9fb03c5-41f6-47d4-a01a-f4809af76d19.png">
+
+
+
 
 ## Source code files
 New feature affected several components: ContentListComponent (/srs/app/components/content-list) to add the possibility of adding songs to a playlist, LibraryComponent (/srs/app/pages/library) for creating playlists.
@@ -17,25 +26,29 @@ All changes are not presented in a detailed way here because there are 23 files 
 ## Design of the fix
 New feature can be represented in following use case diagram:
 
+<img width="526" alt="Screenshot 2023-05-05 at 15 28 27" src="https://user-images.githubusercontent.com/46561409/236488179-ec0efa27-d9db-49b9-9567-0dfc9547680d.png">
+
+
+
 ## Fix source code
+
+<img width="609" alt="Screenshot 2023-05-05 at 15 28 40" src="https://user-images.githubusercontent.com/46561409/236488260-c77c4f3d-5301-404a-8340-82f938385faa.png">
 
 We needed to add two components: CreatePlaylistComponent (form to fill information about new playlist) and SelectPlaylistComponent (dialog box with playlist selection). ContentListComponent has changed since we needed to add a button to a song to add this song to a playlist, LibraryComponent has changed since we added a button for creating playlists. 
 
 Finally, the feature looks like this. A new button for creating playlists was added to the library and after clicking it a form for filling information about new playlist appears.
 
 
+<img width="644" alt="Screenshot 2023-05-05 at 15 29 20" src="https://user-images.githubusercontent.com/46561409/236488360-084a5992-0739-4477-b2c9-1b7ab7c5b45e.png">
+<img width="642" alt="Screenshot 2023-05-05 at 15 29 32" src="https://user-images.githubusercontent.com/46561409/236488368-fdb4de59-e5cf-4d33-80e8-42ee916c9abe.png">
+
+
 
 For songs a new button was added to add songs to playlists, after clicking this button a list of playlists appears and a user can select one.
 
 
-
-
-
-
-
-
-
-
+<img width="310" alt="Screenshot 2023-05-05 at 15 29 44" src="https://user-images.githubusercontent.com/46561409/236488388-15016c68-042a-496c-8c3d-d80a6ab17423.png">
+<img width="328" alt="Screenshot 2023-05-05 at 15 29 52" src="https://user-images.githubusercontent.com/46561409/236488400-c4cb116b-82c9-4d66-be0e-51733a0b7449.png">
 
 
 For testing purposes we used [Spotify API](https://developer.spotify.com/documentation/web-api/reference/get-a-list-of-current-users-playlists).
@@ -93,6 +106,7 @@ Second part of the main page we have the User Stats that spotify by itselves don
 All of this adapts according to the user screen size.
 
 ![printCES](https://user-images.githubusercontent.com/46561409/236485143-4e32da39-bcf4-4e92-9054-d28753bd21bc.png)
+<img width="576" alt="Screenshot 2023-05-05 at 15 25 35" src="https://user-images.githubusercontent.com/46561409/236486029-f02285f9-7dcc-4651-9f95-340aea8bd8e9.png">
 
 
 ## Submit the fix
