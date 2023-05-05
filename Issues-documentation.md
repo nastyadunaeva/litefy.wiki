@@ -41,7 +41,7 @@ For songs a new button was added to add songs to playlists, after clicking this 
 For testing purposes we used [Spotify API](https://developer.spotify.com/documentation/web-api/reference/get-a-list-of-current-users-playlists).
 ## Submit the fix
 The feature is submitted by pull request in Github https://github.com/mathkruger/litefy/pull/120. This pull request was merged into master branch and issue was closed.
-# Second Issue // TODO rename
+# 2. Second Issue // TODO rename
 ## Issue
 The issue can be found at https://github.com/mathkruger/litefy/issues/118, it describes a problem when trying to load language content in PT-eu, since it was unavailable in the program.
 ## Requirements
@@ -58,7 +58,7 @@ Added new option with Portugal flag in available languages;
 Configured support for the new language.
 ## Submit the fix
 The merge request was submitted at https://github.com/mathkruger/litefy/pull/119.
-# Remake Home Page
+# 3. Remake Home Page
 ## Issue
 The issue can be found at https://github.com/mathkruger/litefy/issues/121. 
 Create a more clear home page with User Profile, User top charts, filters by dates and most recently played tracks.
