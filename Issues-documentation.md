@@ -78,8 +78,8 @@ The merge request was submitted at https://github.com/mathkruger/litefy/pull/119
 # 3. Remake Home Page
 
 ## Issue
-The issue can be found at [link](https://github.com/mathkruger/litefy/issues/121). 
 Create a more clear home page with User Profile, User top charts, filters by dates and most recently played tracks.
+The issue can be found at [link](https://github.com/mathkruger/litefy/issues/121). 
 
 ## Requirements
 * As a user, I want to login with my spotify and see my top songs and organize them by short, medium and long term. 
@@ -93,15 +93,19 @@ As a reference we can use spotify's main page where it shows some suggestions. I
 
 ## Source code files
 * **home-component (ts/html/css)**
+
 Mainly adjusted pagination, created a part to introduce the user “Howdy”, fixed the margin top where content was hidden behind the navbar. Created a top down mid align content with a left and right alignment for the user stats, added 3 buttons for the user to select which time range he wants to see the stats.
 
 * **content-list.component (ts/css)**
+
 Adapted the number of artists shown in the main page and also edited some styling in order to improve UI. Made the cards have a hover change of color and also adapted the margin and alignment. 
 
 * **spotify-user.service.ts**
+
 Changed the methods that contain the getters of the api calls to change the range according to user selection.
 
 * **spotify-browse.service.ts**
+
 Changed the number of suggested playlists given by the API. The goal was to show at maximum 5 playlist so no need to get 50 like before.
 
 ## Design of the fix
