@@ -56,7 +56,7 @@ For songs a new button was added to add songs to playlists, after clicking this 
 For testing purposes we used [Spotify API](https://developer.spotify.com/documentation/web-api/reference/get-a-list-of-current-users-playlists).
 ## Submit the fix
 The feature is submitted by pull request in Github https://github.com/mathkruger/litefy/pull/120. This pull request was merged into master branch and issue was closed.
-# 2. Second Issue // TODO rename
+# 2. Support european Portuguese language
 ## Issue
 The issue can be found at https://github.com/mathkruger/litefy/issues/118, it describes a problem when trying to load language content in PT-eu, since it was unavailable in the program.
 ## Requirements
