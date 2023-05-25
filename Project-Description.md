@@ -1,5 +1,5 @@
 ## Description
-Litefy is a lightweight version of the Spotify client that is made for memory and processing restricted smartphone and computer users. It uses Spotify API and allows to add additional features to the Spotify functionality.
+Litefy is a lightweight version of the Spotify client that is made for memory and processing restricted smartphone and computer users. It uses Spotify API and allows to add additional features to the Spotify functionality. To use an application user should firstly login to their Spotify account.
 
 ![litefy_home](https://user-images.githubusercontent.com/56322861/236675747-870524f7-86dd-4f9f-8f1d-7f63bdee04da.png)
 
@@ -8,11 +8,8 @@ The project was started in 2021. The last commit was done in May 1. The owner of
 
 ![commits](https://user-images.githubusercontent.com/56322861/236674439-73166821-f404-4d85-869a-3685313d395c.png)
 
-## How important is it?
-There is a community who is open to help the project grow and the ones that are the users.
-
 ## What is it suitable for?
-All kind of users that have internet access and a Spotify account can connect with this app.
+The project is suitable for all kind of users that have internet access and a Spotify account can connect with this app. The project is suitable for developers who would like to try themselves in the development of web applications and try web technologies in practice. it will also be interesting to participate for those who feel the need for new features, using Spotify. It seems to us that this is a good project to start participating in the development of open source projects.
 
 ## What are the technologies involved?
 For this project [Angular 10](https://angular.io/) and [Node.js](https://nodejs.org/en/) are used. Also it uses Spotify for Developers tools [Spotify API](https://developer.spotify.com/documentation/web-api/reference-beta/) and [Web Playback SDK](https://developer.spotify.com/documentation/web-playback-sdk/quick-start/) which allow to get infromation from user's Spotify account and stream content.
